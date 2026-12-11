@@ -1,3 +1,5 @@
+> **這是 eric6300 的 fork。** 安裝、換電腦、同步原作者更新的步驟見 [FORK.md](FORK.md)。
+
 <p align="center">
   <img src="docs/logo.svg" width="64" height="64" alt="Answer me with HTML のロゴ">
 </p>
